@@ -27,6 +27,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
     if(empty($_POST["password"])) {
         $passErr = "Password is required!";
     } else {
+        
         $password = $_POST["password"];
 
         if(strlen($password) < 8) {
